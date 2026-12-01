@@ -9,6 +9,8 @@
 https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation \
 https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation-ru
 
+Веса Модели - https://www.kaggle.com/models/johnwellingtontech/aspect-aware-attention-absa-semeval2014
+
 ## Структура репозитория
 
 ```text
