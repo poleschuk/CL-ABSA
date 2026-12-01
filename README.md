@@ -4,8 +4,10 @@
 
 В репозитории представлены два эксперимента:
 
-1. **ABSA на SemEval-2014** — модель BERT с Aspect-Aware Attention для английских отзывов о ресторанах.
+1. **ABSA на SemEval-2014** — модель BERT с Aspect-Aware Attention для английских отзывов о ресторанах. https://www.kaggle.com/code/johnwellingtontech/aspect-aware-attention-absa-semeval2014
 2. **Кросс-лингвальный ABSA** — сравнение mBERT и XLM-R, обучение на английской разметке и перенос на русский, немецкий, испанский, китайский, французский и арабский языки. Дополнительно предусмотрена адаптация XLM-R на неразмеченных текстах целевого языка с помощью MLM.
+https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation \
+https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation-ru
 
 ## Структура репозитория
 
