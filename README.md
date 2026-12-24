@@ -16,13 +16,13 @@
 
 В пяти основных ноутбуках сохранены результаты запусков. Чтобы посмотреть таблицы и графики, откройте нужный файл на GitHub.
 
-| Эксперимент | Что проверяется |
-|---|---|
-| [1. BERT на SemEval-2014](Aspect_Aware_Attention_ABSA_SemEval2014.ipynb) | Извлечение аспектов, классификация тональности с аспектным вниманием и пример вызова `analyze_review` |
-| [2. Сравнение архитектур на M-ABSA](Cross_Lingual_ABSA_with_unsupervised_adaptation.ipynb) | mBERT, XLM-R, внимание, проекция признаков и предварительный опыт с MLM |
-| [3. Парная проверка MLM](XLMR_MLM_paired.ipynb) | Как объём неразмеченных текстов и число эпох влияют на перенос |
-| [4. Локальная коррекция границ V2](XLMR_Boundary_Adapters.ipynb) | Как меняется результат, если уточнять метку токена по его соседям |
-| [5. Выравнивание прототипов V3](XLMR_Prototype_Alignment_V3.ipynb) | Помогают ли V2 английские прототипы и центрирование представлений по целевому языку |
+| Эксперимент | Что проверяется | Kaggle |
+|---|---|---|
+| [1. BERT на SemEval-2014](Aspect_Aware_Attention_ABSA_SemEval2014.ipynb) | Извлечение аспектов, классификация тональности с аспектным вниманием и пример вызова `analyze_review` | [Открыть](https://www.kaggle.com/code/johnwellingtontech/aspect-aware-attention-absa-semeval2014) |
+| [2. Сравнение архитектур на M-ABSA](Cross_Lingual_ABSA_with_unsupervised_adaptation.ipynb) | mBERT, XLM-R, внимание, проекция признаков и предварительный опыт с MLM | [Открыть](https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation) |
+| [3. Парная проверка MLM](XLMR_MLM_paired.ipynb) | Как объём неразмеченных текстов и число эпох влияют на перенос | [Открыть](https://www.kaggle.com/code/johnwellingtontech/xlmr-mlm-paired) |
+| [4. Локальная коррекция границ V2](XLMR_Boundary_Adapters.ipynb) | Как меняется результат, если уточнять метку токена по его соседям | [Открыть](https://www.kaggle.com/code/johnwellingtontech/xlmr-boundary-adapters) |
+| [5. Выравнивание прототипов V3](XLMR_Prototype_Alignment_V3.ipynb) | Помогают ли V2 английские прототипы и центрирование представлений по целевому языку | [Открыть](https://www.kaggle.com/code/johnwellingtontech/xlmr-prototype-alignment-v3) |
 
 [Ранняя русскоязычная версия](Cross_Lingual_ABSA_with_unsupervised_adaptation_ru.ipynb) содержит другую конфигурацию и неполный журнал обучения. Для воспроизведения сравнения архитектур используйте ноутбук № 2.
 
@@ -42,7 +42,7 @@
 
 [bert-base-uncased](https://huggingface.co/bert-base-uncased) достиг **86,43 % F1** при извлечении аспектов. При известных границах модель верно определила тональность 930 из 1134 аспектов. Доля правильных ответов составила **82,01 %**, macro-F1 по четырём классам — **59,68 %**. Для редкого класса `conflict` верно классифицированы только 2 из 14 примеров.
 
-[Веса модели SemEval на Kaggle](https://www.kaggle.com/models/johnwellingtontech/aspect-aware-attention-absa-semeval2014) · [Ноутбук на Kaggle](https://www.kaggle.com/code/johnwellingtontech/aspect-aware-attention-absa-semeval2014)
+[Веса модели SemEval на Kaggle](https://www.kaggle.com/models/johnwellingtontech/aspect-aware-attention-absa-semeval2014)
 
 ### Сравнение архитектур на M-ABSA
 
@@ -58,7 +58,7 @@
 
 В предварительном опыте классификаторы получили веса уже обученной модели. Кроме того, при `MLM_EPOCHS=2` функция `run_mlm_adaptation` выполняет один проход по текстам. Для оценки вклада MLM используйте парный эксперимент ниже.
 
-[Сравнение на Kaggle](https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation) · [Русскоязычная версия на Kaggle](https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation-ru)
+[Русскоязычная версия на Kaggle](https://www.kaggle.com/code/johnwellingtontech/cross-lingual-absa-with-unsupervised-adaptation-ru)
 
 ### Парные эксперименты с XLM-R
 
